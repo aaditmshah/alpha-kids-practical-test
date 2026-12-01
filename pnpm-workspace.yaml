@@ -1,6 +1,6 @@
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@1.4.0
-  vite-plus: 1.4.0
+  vite-plus: 1.5.1
   # The Vitest that Vite+ 1.4.0 ships. @amiceli/vitest-cucumber asks for vitest as a peer, so the
   # catalog and override keep every package on this one copy.
   vitest: 5.0.5
