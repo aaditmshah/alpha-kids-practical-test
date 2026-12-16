@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
 
       # Pinned exactly: the `v1` tag no longer receives updates. Dependabot moves this forward.
-      - uses: voidzero-dev/setup-vp@v1.22.0
+      - uses: voidzero-dev/setup-vp@v1.22.1
         with:
           node-version: "26"
           cache: true
